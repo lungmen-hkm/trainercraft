@@ -1,10 +1,10 @@
 {
   "format_version": 2,
   "header": {
-    "description": "TrainerCraft BLE Speed Bridge Add-on",
-    "name": "TrainerCraft BP BETA-2",
+    "description": "TrainerCraft BLE Speed Bridge Add-on v1.0.0",
+    "name": "TrainerCraft v1.0.0",
     "uuid": "268af4b7-60b0-45d6-9bb2-5b766ec2ec3d",
-    "version": [1, 0, 2],
+    "version": [1, 0, 0],
     "min_engine_version": [1, 20, 0]
   },
   "modules": [
@@ -12,14 +12,14 @@
       "description": "Behavior Pack Module",
       "type": "data",
       "uuid": "65f36451-0b79-42c9-b334-207d4b1ad24b",
-      "version": [1, 0, 2]
+      "version": [1, 0, 0]
     },
     {
       "description": "Script API Module",
       "type": "script",
       "language": "javascript",
       "uuid": "de50e3a9-c5f4-4f2e-9da6-207d4b1ad24b",
-      "version": [1, 0, 2],
+      "version": [1, 0, 0],
       "entry": "scripts/main.js"
     }
   ],
