@@ -6,10 +6,6 @@
   </a>
 </p>
 
-
-> **PROJECT STATUS: WORK IN PROGRESS (WIP)**  
-> This project is under active development and integration testing. The core pipeline successfully connects physical Bluetooth bike sensors to Minecraft Bedrock Edition, though optimization and additional feature integrations are ongoing.
-
 ---
 
 ## Project Overview
